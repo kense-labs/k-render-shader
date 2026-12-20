@@ -1,6 +1,6 @@
 # k-render-shader
 
-K1467 · 着色器编译接口 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1467 · 着色器编译接口 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 纯 K 着色器编译校验与资源静态分析器，验证阶段(Vertex/Fragment/Compute)、入口名非空与计算工作组上限(<=1024)。
 
@@ -11,7 +11,7 @@ K1467 · 着色器编译接口 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) ·
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import render_shader;`：
 
 ```sh
-k add kense-labs/k-render-shader --version "^0.1.0"
+k add kense-labs/k-render-shader --version "^0.1.1"
 k lock
 k audit
 ```
