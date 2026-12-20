@@ -1,0 +1,8 @@
+{
+  "scope": "纯 K 着色器编译校验与资源静态分析器，验证阶段(Vertex/Fragment/Compute)、入口名非空与计算工作组上限(<=1024)。",
+  "domain": "着色器阶段(0..3)、入口名空/非空与计算工作组大小共 24 组验证。",
+  "mutant": [
+    "    if req.stage == 2 && (req.wg_x <= 0 || req.wg_y <= 0 || req.wg_z <= 0 || inv > 1024) {",
+    "    if req.stage == 2 && (req.wg_x <= 0 || req.wg_y <= 0 || req.wg_z <= 0 || inv > 4096) {"
+  ]
+}
