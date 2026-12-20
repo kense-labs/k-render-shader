@@ -1,7 +1,7 @@
 namespace render_shader;
 
 import std;
-import .internal.core;
+import .internal.render_shader_core;
 
 struct ShaderSpec {
     stage:     i64 = 0,
@@ -41,6 +41,6 @@ fn compile_shader(entry: const u8[:], req: ShaderSpec&) -> ShaderArtifact {
         ok:          true,
         rc:          0,
         invocations: if req.stage == 2 { inv } else { 1 },
-        digest:      core::hash_name(entry, req.stage),
+        digest:      render_shader_core::hash_name(entry, req.stage),
     };
 }

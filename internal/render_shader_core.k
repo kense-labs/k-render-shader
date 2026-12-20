@@ -1,4 +1,4 @@
-namespace core;
+namespace render_shader_core;
 
 import std;
 
