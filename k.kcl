@@ -1,6 +1,6 @@
 package {
     name = "render_shader"
-    version = "0.1.1"
+    version = "0.1.2"
     license = "MIT"
     edition = "2026"
     description = "K1467 K 着色器编译接口 (图形与媒体 / 渲染与后端)"
