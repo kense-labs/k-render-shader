@@ -18,7 +18,7 @@ struct ShaderArtifact {
     digest:      i64  = 0,
 }
 
-fn shader_diagnostic(rc: i64) -> const u8[:] {
+inline fn shader_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "unsupported_shader_stage"; }
     if rc == 2 { return "empty_entry_point"; }
@@ -26,7 +26,7 @@ fn shader_diagnostic(rc: i64) -> const u8[:] {
     return "unknown_error";
 }
 
-fn compile_shader(entry: const u8[:], req: ShaderSpec&) -> ShaderArtifact {
+inline fn compile_shader(entry: const u8[:], req: ShaderSpec&) -> ShaderArtifact {
     if req.stage < 0 || req.stage > 2 {
         return ShaderArtifact { ok: false, rc: 1, .. };
     }
